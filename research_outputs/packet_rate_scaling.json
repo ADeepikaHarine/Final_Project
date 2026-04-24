@@ -1,0 +1,54 @@
+{
+  "experiment": "packet_rate_scaling",
+  "results": [
+    {
+      "tier": "1k",
+      "pps": 1000,
+      "windows_run": 15000,
+      "duration_s": 15,
+      "peak_rss_mb": 159.6,
+      "mean_cpu_pct": 83.3,
+      "recall": 0.0294,
+      "fpr": 0.0,
+      "f1": 0.057,
+      "p99_lat_ms": 0.3993
+    },
+    {
+      "tier": "10k",
+      "pps": 10000,
+      "windows_run": 50000,
+      "duration_s": 15,
+      "peak_rss_mb": 160.8,
+      "mean_cpu_pct": 94.4,
+      "recall": 0.0339,
+      "fpr": 0.0,
+      "f1": 0.0655,
+      "p99_lat_ms": 0.3761
+    },
+    {
+      "tier": "25k",
+      "pps": 25000,
+      "windows_run": 50000,
+      "duration_s": 15,
+      "peak_rss_mb": 161.8,
+      "mean_cpu_pct": 94.4,
+      "recall": 0.0354,
+      "fpr": 0.0,
+      "f1": 0.0684,
+      "p99_lat_ms": 0.3833
+    },
+    {
+      "tier": "50k",
+      "pps": 50000,
+      "windows_run": 50000,
+      "duration_s": 15,
+      "peak_rss_mb": 162.7,
+      "mean_cpu_pct": 93.4,
+      "recall": 0.0331,
+      "fpr": 0.0,
+      "f1": 0.064,
+      "p99_lat_ms": 0.4046
+    }
+  ],
+  "generated_at": "2026-03-15T19:07:54Z"
+}

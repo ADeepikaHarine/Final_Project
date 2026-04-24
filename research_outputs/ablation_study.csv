@@ -1,0 +1,9 @@
+config,description,accuracy,precision,recall,f1,memory_delta_mb,mean_latency_ms,retrain_count,drift_count,drift_recovery_events,nu,window_size,pht_enabled,fl_enabled,feature_set,tier,trigger_rate_pct,true_critical_blocks,false_critical_blocks,mean_trigger_latency_ms
+C0_static_ocsvm,"Static OC-SVM (no drift, no FL)",0.2333,0.2333,1.0,0.3784,0.03,0.0018,0,0,N/A,0.05,200,False,False,,,,,,
+C1_ocsvm_pht,OC-SVM + PHT Drift Detection,0.2222,0.2247,0.9524,0.3636,0.07,0.0782,21,38,2,0.05,200,True,False,,,,,,
+C2_ocsvm_pht_fl,OC-SVM + PHT + Federated Learning,0.2333,0.2333,1.0,0.3784,0.07,0.0709,23,48,3,0.05,200,True,True,,,,,,
+C4_pht_nu001,OC-SVM + PHT — nu=0.01 (low-FPR),0.1444,0.1585,0.619,0.2524,0.07,0.0706,21,38,2,0.01,200,True,False,,,,,,
+C5_pht_nu010,OC-SVM + PHT — nu=0.10 (high-sensitivity),0.2222,0.2247,0.9524,0.3636,0.07,0.0773,21,38,2,0.1,200,True,False,,,,,,
+C6_pht_W100,OC-SVM + PHT — Window=100 (small buffer),0.2111,0.1875,0.7143,0.297,0.04,0.0722,21,38,2,0.05,100,True,False,,,,,,
+C7_elastic_ocsvm,"Elastic OC-SVM — LEAN tier (5-feature, adaptive PHT λ=30)",0.7222,0.3,0.1429,0.1935,0.07,0.079,22,37,N/A,0.05,200,True,False,lean,LEAN,,,,0.079
+C8_cross_layer,"Cross-Layer Correlation (net>0.7 + syscall, 500ms window)",1.0,1.0,1.0,1.0,0.0,0.1274,0,0,N/A,,,False,False,cross_layer,MIXED,33.5,67,0,0.1274

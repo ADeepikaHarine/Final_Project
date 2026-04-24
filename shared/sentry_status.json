@@ -1,0 +1,7 @@
+{
+  "service": "sentry",
+  "status": "running",
+  "timestamp": "2026-04-07T16:45:00.962436+00:00",
+  "arp_table_size": 1,
+  "alert_count": 1027
+}

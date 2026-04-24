@@ -1,0 +1,1489 @@
+[
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T15:46:22.507662+00:00",
+    "unix_ms": 1771947982507,
+    "src_ip": "192.168.1.100"
+  },
+  {
+    "event": "detection",
+    "attack_type": "",
+    "timestamp": "2026-02-24T15:46:22.507866+00:00",
+    "unix_ms": 1771947995007,
+    "score": 0.854,
+    "method": "statistical_zscore"
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "",
+    "timestamp": "2026-02-24T15:46:22.507871+00:00",
+    "unix_ms": 1771948010807,
+    "ip": "192.168.1.100",
+    "reason": "anomaly_score=0.85"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-24T15:46:22.507875+00:00",
+    "unix_ms": 1771948017507,
+    "victim_ip": "192.168.1.1"
+  },
+  {
+    "event": "detection",
+    "attack_type": "",
+    "timestamp": "2026-02-24T15:46:22.507878+00:00",
+    "unix_ms": 1771948029707,
+    "score": 0.921,
+    "method": "statistical_zscore"
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "",
+    "timestamp": "2026-02-24T15:46:22.507881+00:00",
+    "unix_ms": 1771948045307,
+    "ip": "192.168.1.1",
+    "reason": "anomaly_score=0.92"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-24T16:24:53.604367+00:00",
+    "unix_ms": 1771950293604,
+    "victim_ip": "192.168.1.1"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T16:24:53.618303+00:00",
+    "unix_ms": 1771950293618,
+    "src_ip": "192.168.1.100",
+    "num_events": 30
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T16:24:55.445817+00:00",
+    "unix_ms": 1771950295445,
+    "src_ip": "10.0.0.42",
+    "count": 10
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-02-24T16:42:42.740594+00:00",
+    "unix_ms": 1771951362740,
+    "score": 1.0,
+    "flagged_ips": [],
+    "method": "statistical_zscore"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-24T16:45:33.662067+00:00",
+    "unix_ms": 1771951533662,
+    "victim_ip": "192.168.1.1"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T16:45:33.676195+00:00",
+    "unix_ms": 1771951533676,
+    "src_ip": "192.168.1.100",
+    "num_events": 30
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T16:45:35.540000+00:00",
+    "unix_ms": 1771951535539,
+    "src_ip": "10.0.0.42",
+    "count": 10
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T16:57:32.172665+00:00",
+    "unix_ms": 1771952252718,
+    "run_id": 1
+  },
+  {
+    "event": "detection",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T16:57:32.172665+00:00",
+    "unix_ms": 1771952257672,
+    "score": 0.8864,
+    "run_id": 1
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T16:57:32.172665+00:00",
+    "unix_ms": 1771952260039,
+    "run_id": 1
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T16:57:32.228285+00:00",
+    "unix_ms": 1771952252718,
+    "run_id": 2
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T16:57:32.228285+00:00",
+    "unix_ms": 1771952260572,
+    "score": 0.759,
+    "run_id": 2
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T16:57:32.228285+00:00",
+    "unix_ms": 1771952267896,
+    "run_id": 2
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T16:57:32.283556+00:00",
+    "unix_ms": 1771952252718,
+    "run_id": 3
+  },
+  {
+    "event": "detection",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T16:57:32.283556+00:00",
+    "unix_ms": 1771952259517,
+    "score": 0.8581,
+    "run_id": 3
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T16:57:32.283556+00:00",
+    "unix_ms": 1771952263726,
+    "run_id": 3
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T16:57:32.336960+00:00",
+    "unix_ms": 1771952252718,
+    "run_id": 4
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T16:57:32.336960+00:00",
+    "unix_ms": 1771952254296,
+    "score": 0.757,
+    "run_id": 4
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T16:57:32.336960+00:00",
+    "unix_ms": 1771952265927,
+    "run_id": 4
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T16:57:32.392098+00:00",
+    "unix_ms": 1771952252718,
+    "run_id": 5
+  },
+  {
+    "event": "detection",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T16:57:32.392098+00:00",
+    "unix_ms": 1771952261760,
+    "score": 0.8089,
+    "run_id": 5
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T16:57:32.392098+00:00",
+    "unix_ms": 1771952269296,
+    "run_id": 5
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T16:57:32.451275+00:00",
+    "unix_ms": 1771952252718,
+    "run_id": 6
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T16:57:32.451275+00:00",
+    "unix_ms": 1771952255110,
+    "score": 0.8885,
+    "run_id": 6
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T16:57:32.451275+00:00",
+    "unix_ms": 1771952269672,
+    "run_id": 6
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T16:57:32.506473+00:00",
+    "unix_ms": 1771952252718,
+    "run_id": 7
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T16:57:32.506473+00:00",
+    "unix_ms": 1771952257945,
+    "score": 0.7532,
+    "run_id": 7
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T16:57:32.506473+00:00",
+    "unix_ms": 1771952265617,
+    "run_id": 7
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-24T16:57:32.559073+00:00",
+    "unix_ms": 1771952252718,
+    "run_id": 8
+  },
+  {
+    "event": "detection",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-24T16:57:32.559073+00:00",
+    "unix_ms": 1771952259749,
+    "score": 0.9426,
+    "run_id": 8
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-24T16:57:32.559073+00:00",
+    "unix_ms": 1771952272441,
+    "run_id": 8
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T16:57:32.611935+00:00",
+    "unix_ms": 1771952252718,
+    "run_id": 9
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T16:57:32.611935+00:00",
+    "unix_ms": 1771952256316,
+    "score": 0.7734,
+    "run_id": 9
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T16:57:32.611935+00:00",
+    "unix_ms": 1771952260116,
+    "run_id": 9
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-24T16:57:32.663281+00:00",
+    "unix_ms": 1771952252718,
+    "run_id": 10
+  },
+  {
+    "event": "detection",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-24T16:57:32.663281+00:00",
+    "unix_ms": 1771952260803,
+    "score": 0.8226,
+    "run_id": 10
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-24T16:57:32.663281+00:00",
+    "unix_ms": 1771952272757,
+    "run_id": 10
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T17:23:22.219114+00:00",
+    "unix_ms": 1771953802775,
+    "run_id": 1
+  },
+  {
+    "event": "detection",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T17:23:22.219114+00:00",
+    "unix_ms": 1771953807729,
+    "score": 0.8864,
+    "run_id": 1
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T17:23:22.219114+00:00",
+    "unix_ms": 1771953810096,
+    "run_id": 1
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T17:23:22.276505+00:00",
+    "unix_ms": 1771953802775,
+    "run_id": 2
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T17:23:22.276505+00:00",
+    "unix_ms": 1771953810629,
+    "score": 0.759,
+    "run_id": 2
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T17:23:22.276505+00:00",
+    "unix_ms": 1771953817953,
+    "run_id": 2
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T17:23:22.332119+00:00",
+    "unix_ms": 1771953802775,
+    "run_id": 3
+  },
+  {
+    "event": "detection",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T17:23:22.332119+00:00",
+    "unix_ms": 1771953809574,
+    "score": 0.8581,
+    "run_id": 3
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T17:23:22.332119+00:00",
+    "unix_ms": 1771953813783,
+    "run_id": 3
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T17:23:22.385139+00:00",
+    "unix_ms": 1771953802775,
+    "run_id": 4
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T17:23:22.385139+00:00",
+    "unix_ms": 1771953804353,
+    "score": 0.757,
+    "run_id": 4
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T17:23:22.385139+00:00",
+    "unix_ms": 1771953815984,
+    "run_id": 4
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T17:23:22.438775+00:00",
+    "unix_ms": 1771953802775,
+    "run_id": 5
+  },
+  {
+    "event": "detection",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T17:23:22.438775+00:00",
+    "unix_ms": 1771953811817,
+    "score": 0.8089,
+    "run_id": 5
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-24T17:23:22.438775+00:00",
+    "unix_ms": 1771953819353,
+    "run_id": 5
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T17:23:22.493905+00:00",
+    "unix_ms": 1771953802775,
+    "run_id": 6
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T17:23:22.493905+00:00",
+    "unix_ms": 1771953805167,
+    "score": 0.8885,
+    "run_id": 6
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T17:23:22.493905+00:00",
+    "unix_ms": 1771953819729,
+    "run_id": 6
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T17:23:22.549014+00:00",
+    "unix_ms": 1771953802775,
+    "run_id": 7
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T17:23:22.549014+00:00",
+    "unix_ms": 1771953808002,
+    "score": 0.7532,
+    "run_id": 7
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T17:23:22.549014+00:00",
+    "unix_ms": 1771953815674,
+    "run_id": 7
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-24T17:23:22.604115+00:00",
+    "unix_ms": 1771953802775,
+    "run_id": 8
+  },
+  {
+    "event": "detection",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-24T17:23:22.604115+00:00",
+    "unix_ms": 1771953809806,
+    "score": 0.9426,
+    "run_id": 8
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-24T17:23:22.604115+00:00",
+    "unix_ms": 1771953822498,
+    "run_id": 8
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T17:23:22.659217+00:00",
+    "unix_ms": 1771953802775,
+    "run_id": 9
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T17:23:22.659217+00:00",
+    "unix_ms": 1771953806373,
+    "score": 0.7734,
+    "run_id": 9
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-24T17:23:22.659217+00:00",
+    "unix_ms": 1771953810173,
+    "run_id": 9
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-24T17:23:22.714400+00:00",
+    "unix_ms": 1771953802775,
+    "run_id": 10
+  },
+  {
+    "event": "detection",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-24T17:23:22.714400+00:00",
+    "unix_ms": 1771953810860,
+    "score": 0.8226,
+    "run_id": 10
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-24T17:23:22.714400+00:00",
+    "unix_ms": 1771953822814,
+    "run_id": 10
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-02-24T17:24:04.784012+00:00",
+    "unix_ms": 1771953844784,
+    "score": 1.0,
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "statistical_zscore"
+  },
+  {
+    "event": "action_taken",
+    "timestamp": "2026-02-24T17:24:09.418591+00:00",
+    "unix_ms": 1771953849418,
+    "ip": "10.4.18.229",
+    "reason": "anomaly_score=1.00",
+    "expires_at": "2026-02-24T18:24:09.417120+00:00"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-25T10:36:22.504239+00:00",
+    "unix_ms": 1772015782504,
+    "victim_ip": "192.168.1.1"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-25T10:36:22.516612+00:00",
+    "unix_ms": 1772015782516,
+    "src_ip": "192.168.1.100",
+    "num_events": 30
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-25T10:36:24.397789+00:00",
+    "unix_ms": 1772015784397,
+    "src_ip": "10.0.0.42",
+    "count": 10
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-02-25T10:36:25.534485+00:00",
+    "unix_ms": 1772015785534,
+    "score": 1.0,
+    "flagged_ips": [
+      "192.168.1.100",
+      "192.168.1.1"
+    ],
+    "method": "statistical_zscore"
+  },
+  {
+    "event": "action_taken",
+    "timestamp": "2026-02-25T10:36:30.880836+00:00",
+    "unix_ms": 1772015790880,
+    "ip": "192.168.1.100",
+    "reason": "anomaly_score=1.00",
+    "expires_at": "2026-02-25T11:36:30.879389+00:00"
+  },
+  {
+    "event": "action_taken",
+    "timestamp": "2026-02-25T10:36:30.888715+00:00",
+    "unix_ms": 1772015790888,
+    "ip": "192.168.1.1",
+    "reason": "anomaly_score=1.00",
+    "expires_at": "2026-02-25T11:36:30.887991+00:00"
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-02-25T10:56:34.515242+00:00",
+    "unix_ms": 1772016994515,
+    "score": 1.0,
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "statistical_zscore"
+  },
+  {
+    "event": "action_taken",
+    "timestamp": "2026-02-25T10:56:45.210768+00:00",
+    "unix_ms": 1772017005210,
+    "ip": "10.4.18.229",
+    "reason": "anomaly_score=1.00",
+    "expires_at": "2026-02-25T11:56:45.209011+00:00"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-25T10:57:31.876784+00:00",
+    "unix_ms": 1772017051876,
+    "victim_ip": "192.168.1.1"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-25T10:57:31.890733+00:00",
+    "unix_ms": 1772017051890,
+    "src_ip": "192.168.1.100",
+    "num_events": 30
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-25T10:57:33.693272+00:00",
+    "unix_ms": 1772017053693,
+    "src_ip": "10.0.0.42",
+    "count": 10
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-25T10:58:43.458667+00:00",
+    "unix_ms": 1772017124004,
+    "run_id": 1
+  },
+  {
+    "event": "detection",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-25T10:58:43.458667+00:00",
+    "unix_ms": 1772017128958,
+    "score": 0.8864,
+    "run_id": 1
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-25T10:58:43.458667+00:00",
+    "unix_ms": 1772017131325,
+    "run_id": 1
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-25T10:58:43.511778+00:00",
+    "unix_ms": 1772017124004,
+    "run_id": 2
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-25T10:58:43.511778+00:00",
+    "unix_ms": 1772017131858,
+    "score": 0.759,
+    "run_id": 2
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-25T10:58:43.511778+00:00",
+    "unix_ms": 1772017139182,
+    "run_id": 2
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-25T10:58:43.564089+00:00",
+    "unix_ms": 1772017124004,
+    "run_id": 3
+  },
+  {
+    "event": "detection",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-25T10:58:43.564089+00:00",
+    "unix_ms": 1772017130803,
+    "score": 0.8581,
+    "run_id": 3
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-25T10:58:43.564089+00:00",
+    "unix_ms": 1772017135012,
+    "run_id": 3
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-25T10:58:43.618460+00:00",
+    "unix_ms": 1772017124004,
+    "run_id": 4
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-25T10:58:43.618460+00:00",
+    "unix_ms": 1772017125582,
+    "score": 0.757,
+    "run_id": 4
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-25T10:58:43.618460+00:00",
+    "unix_ms": 1772017137213,
+    "run_id": 4
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-25T10:58:43.670400+00:00",
+    "unix_ms": 1772017124004,
+    "run_id": 5
+  },
+  {
+    "event": "detection",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-25T10:58:43.670400+00:00",
+    "unix_ms": 1772017133046,
+    "score": 0.8089,
+    "run_id": 5
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-25T10:58:43.670400+00:00",
+    "unix_ms": 1772017140582,
+    "run_id": 5
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-25T10:58:43.725526+00:00",
+    "unix_ms": 1772017124004,
+    "run_id": 6
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-25T10:58:43.725526+00:00",
+    "unix_ms": 1772017126396,
+    "score": 0.8885,
+    "run_id": 6
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-25T10:58:43.725526+00:00",
+    "unix_ms": 1772017140958,
+    "run_id": 6
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-25T10:58:43.780598+00:00",
+    "unix_ms": 1772017124004,
+    "run_id": 7
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-25T10:58:43.780598+00:00",
+    "unix_ms": 1772017129231,
+    "score": 0.7532,
+    "run_id": 7
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-25T10:58:43.780598+00:00",
+    "unix_ms": 1772017136903,
+    "run_id": 7
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-25T10:58:43.835689+00:00",
+    "unix_ms": 1772017124004,
+    "run_id": 8
+  },
+  {
+    "event": "detection",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-25T10:58:43.835689+00:00",
+    "unix_ms": 1772017131035,
+    "score": 0.9426,
+    "run_id": 8
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-25T10:58:43.835689+00:00",
+    "unix_ms": 1772017143727,
+    "run_id": 8
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-25T10:58:43.890788+00:00",
+    "unix_ms": 1772017124004,
+    "run_id": 9
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-25T10:58:43.890788+00:00",
+    "unix_ms": 1772017127602,
+    "score": 0.7734,
+    "run_id": 9
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-25T10:58:43.890788+00:00",
+    "unix_ms": 1772017131402,
+    "run_id": 9
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-25T10:58:43.946043+00:00",
+    "unix_ms": 1772017124004,
+    "run_id": 10
+  },
+  {
+    "event": "detection",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-25T10:58:43.946043+00:00",
+    "unix_ms": 1772017132089,
+    "score": 0.8226,
+    "run_id": 10
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-25T10:58:43.946043+00:00",
+    "unix_ms": 1772017144043,
+    "run_id": 10
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-28T10:20:32.854465+00:00",
+    "unix_ms": 1772274032854,
+    "victim_ip": "192.168.1.1"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-28T10:20:32.864414+00:00",
+    "unix_ms": 1772274032864,
+    "src_ip": "192.168.1.100",
+    "num_events": 30
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:20:34.654483+00:00",
+    "unix_ms": 1772274034654,
+    "src_ip": "10.0.0.42",
+    "count": 10
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-28T10:27:25.223100+00:00",
+    "unix_ms": 1772274445223,
+    "victim_ip": "192.168.1.1"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-28T10:27:25.237691+00:00",
+    "unix_ms": 1772274445237,
+    "src_ip": "192.168.1.100",
+    "num_events": 30
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:27:27.040894+00:00",
+    "unix_ms": 1772274447040,
+    "src_ip": "10.0.0.42",
+    "count": 10
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-28T10:28:38.840610+00:00",
+    "unix_ms": 1772274519401,
+    "run_id": 1
+  },
+  {
+    "event": "detection",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-28T10:28:38.840610+00:00",
+    "unix_ms": 1772274524355,
+    "score": 0.8864,
+    "run_id": 1
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-28T10:28:38.840610+00:00",
+    "unix_ms": 1772274526722,
+    "run_id": 1
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:28:38.897925+00:00",
+    "unix_ms": 1772274519401,
+    "run_id": 2
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:28:38.897925+00:00",
+    "unix_ms": 1772274527255,
+    "score": 0.759,
+    "run_id": 2
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:28:38.897925+00:00",
+    "unix_ms": 1772274534579,
+    "run_id": 2
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-28T10:28:38.957106+00:00",
+    "unix_ms": 1772274519401,
+    "run_id": 3
+  },
+  {
+    "event": "detection",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-28T10:28:38.957106+00:00",
+    "unix_ms": 1772274526200,
+    "score": 0.8581,
+    "run_id": 3
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-28T10:28:38.957106+00:00",
+    "unix_ms": 1772274530409,
+    "run_id": 3
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:28:39.012307+00:00",
+    "unix_ms": 1772274519401,
+    "run_id": 4
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:28:39.012307+00:00",
+    "unix_ms": 1772274520979,
+    "score": 0.757,
+    "run_id": 4
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:28:39.012307+00:00",
+    "unix_ms": 1772274532610,
+    "run_id": 4
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-28T10:28:39.067423+00:00",
+    "unix_ms": 1772274519401,
+    "run_id": 5
+  },
+  {
+    "event": "detection",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-28T10:28:39.067423+00:00",
+    "unix_ms": 1772274528443,
+    "score": 0.8089,
+    "run_id": 5
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-28T10:28:39.067423+00:00",
+    "unix_ms": 1772274535979,
+    "run_id": 5
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:28:39.122537+00:00",
+    "unix_ms": 1772274519401,
+    "run_id": 6
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:28:39.122537+00:00",
+    "unix_ms": 1772274521793,
+    "score": 0.8885,
+    "run_id": 6
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:28:39.122537+00:00",
+    "unix_ms": 1772274536355,
+    "run_id": 6
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:28:39.177653+00:00",
+    "unix_ms": 1772274519401,
+    "run_id": 7
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:28:39.177653+00:00",
+    "unix_ms": 1772274524628,
+    "score": 0.7532,
+    "run_id": 7
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:28:39.177653+00:00",
+    "unix_ms": 1772274532300,
+    "run_id": 7
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-28T10:28:39.232819+00:00",
+    "unix_ms": 1772274519401,
+    "run_id": 8
+  },
+  {
+    "event": "detection",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-28T10:28:39.232819+00:00",
+    "unix_ms": 1772274526432,
+    "score": 0.9426,
+    "run_id": 8
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-28T10:28:39.232819+00:00",
+    "unix_ms": 1772274539124,
+    "run_id": 8
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:28:39.288931+00:00",
+    "unix_ms": 1772274519401,
+    "run_id": 9
+  },
+  {
+    "event": "detection",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:28:39.288931+00:00",
+    "unix_ms": 1772274522999,
+    "score": 0.7734,
+    "run_id": 9
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:28:39.288931+00:00",
+    "unix_ms": 1772274526799,
+    "run_id": 9
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-28T10:28:39.342727+00:00",
+    "unix_ms": 1772274519401,
+    "run_id": 10
+  },
+  {
+    "event": "detection",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-28T10:28:39.342727+00:00",
+    "unix_ms": 1772274527486,
+    "score": 0.8226,
+    "run_id": 10
+  },
+  {
+    "event": "action_taken",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-28T10:28:39.342727+00:00",
+    "unix_ms": 1772274539440,
+    "run_id": 10
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-02-28T10:28:59.952386+00:00",
+    "unix_ms": 1772274539952,
+    "score": 1.0,
+    "flagged_ips": [],
+    "method": "statistical_zscore"
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-02-28T10:29:09.970593+00:00",
+    "unix_ms": 1772274549970,
+    "score": 1.0,
+    "flagged_ips": [],
+    "method": "statistical_zscore"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-28T10:29:35.690789+00:00",
+    "unix_ms": 1772274575690,
+    "victim_ip": "192.168.1.1"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-28T10:29:35.695417+00:00",
+    "unix_ms": 1772274575695,
+    "src_ip": "192.168.1.100",
+    "num_events": 30
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:29:37.531994+00:00",
+    "unix_ms": 1772274577531,
+    "src_ip": "10.0.0.42",
+    "count": 10
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-28T10:32:18.177367+00:00",
+    "unix_ms": 1772274738177,
+    "victim_ip": "192.168.1.1"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-28T10:32:18.191820+00:00",
+    "unix_ms": 1772274738191,
+    "src_ip": "192.168.1.100",
+    "num_events": 30
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:32:20.032043+00:00",
+    "unix_ms": 1772274740032,
+    "src_ip": "10.0.0.42",
+    "count": 10
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-28T10:34:58.977988+00:00",
+    "unix_ms": 1772274898977,
+    "victim_ip": "192.168.1.1"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-28T10:34:58.990846+00:00",
+    "unix_ms": 1772274898990,
+    "src_ip": "192.168.1.100",
+    "num_events": 30
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:35:00.834841+00:00",
+    "unix_ms": 1772274900834,
+    "src_ip": "10.0.0.42",
+    "count": 10
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-02-28T10:40:18.808016+00:00",
+    "unix_ms": 1772275218808,
+    "score": 0.848,
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "statistical_zscore"
+  },
+  {
+    "event": "action_taken",
+    "timestamp": "2026-02-28T10:40:19.700121+00:00",
+    "unix_ms": 1772275219700,
+    "ip": "10.4.18.229",
+    "reason": "anomaly_score=0.85",
+    "expires_at": "2026-02-28T11:40:19.697474+00:00"
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-02-28T10:40:28.832211+00:00",
+    "unix_ms": 1772275228832,
+    "score": 0.8657,
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "statistical_zscore"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-02-28T10:42:03.109234+00:00",
+    "unix_ms": 1772275323109,
+    "victim_ip": "192.168.1.1"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-02-28T10:42:03.119450+00:00",
+    "unix_ms": 1772275323119,
+    "src_ip": "192.168.1.100",
+    "num_events": 30
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-02-28T10:42:04.937172+00:00",
+    "unix_ms": 1772275324937,
+    "src_ip": "10.0.0.42",
+    "count": 10
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-03-02T18:54:30.028341+00:00",
+    "unix_ms": 1772477670028,
+    "victim_ip": "192.168.1.1"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-03-02T18:54:30.039609+00:00",
+    "unix_ms": 1772477670039,
+    "src_ip": "192.168.1.100",
+    "num_events": 30
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-03-02T18:54:31.775099+00:00",
+    "unix_ms": 1772477671775,
+    "src_ip": "10.0.0.42",
+    "count": 10
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-03-02T18:55:19.018862+00:00",
+    "unix_ms": 1772477719018,
+    "score": 0.9181,
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "statistical_zscore"
+  },
+  {
+    "event": "action_taken",
+    "timestamp": "2026-03-02T18:55:31.474178+00:00",
+    "unix_ms": 1772477731474,
+    "ip": "10.4.18.229",
+    "reason": "anomaly_score=0.92",
+    "expires_at": "2026-03-02T19:55:31.472065+00:00"
+  },
+  {
+    "event": "action_taken",
+    "timestamp": "2026-03-03T04:36:06.430709+00:00",
+    "unix_ms": 1772512566430,
+    "ip": "10.4.18.229",
+    "reason": "anomaly_score=0.92",
+    "expires_at": "2026-03-03T05:36:06.430415+00:00"
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-03-03T04:38:33.432899+00:00",
+    "unix_ms": 1772512713432,
+    "score": 0.8156,
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "statistical_zscore"
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-03-03T04:59:16.998722+00:00",
+    "unix_ms": 1772513956998,
+    "score": 1.0,
+    "flagged_ips": [],
+    "method": "statistical_zscore"
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-03-03T04:59:47.073861+00:00",
+    "unix_ms": 1772513987073,
+    "score": 0.7966,
+    "flagged_ips": [],
+    "method": "statistical_zscore"
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-03-03T05:08:38.415228+00:00",
+    "unix_ms": 1772514518415,
+    "score": 0.7521,
+    "flagged_ips": [],
+    "method": "statistical_zscore"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-03-15T18:52:10.846964+00:00",
+    "unix_ms": 1773600730846,
+    "victim_ip": "192.168.1.1"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-03-15T18:52:10.859938+00:00",
+    "unix_ms": 1773600730859,
+    "src_ip": "192.168.1.100",
+    "num_events": 30
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-03-15T18:52:12.728164+00:00",
+    "unix_ms": 1773600732728,
+    "src_ip": "10.0.0.42",
+    "count": 10
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-04-07T16:16:48.384875+00:00",
+    "unix_ms": 1775578608384,
+    "victim_ip": "192.168.1.1"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-04-07T16:16:48.396088+00:00",
+    "unix_ms": 1775578608396,
+    "src_ip": "192.168.1.100",
+    "num_events": 30
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-04-07T16:16:50.072043+00:00",
+    "unix_ms": 1775578610072,
+    "src_ip": "10.0.0.42",
+    "count": 10
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "ARP_SPOOFING",
+    "timestamp": "2026-04-07T16:32:48.132332+00:00",
+    "unix_ms": 1775579568132,
+    "victim_ip": "192.168.1.1"
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "PORT_SCAN_DETECTED",
+    "timestamp": "2026-04-07T16:32:48.139872+00:00",
+    "unix_ms": 1775579568139,
+    "src_ip": "192.168.1.100",
+    "num_events": 30
+  },
+  {
+    "event": "attack_start",
+    "attack_type": "UNUSUAL_OUTBOUND",
+    "timestamp": "2026-04-07T16:32:49.873383+00:00",
+    "unix_ms": 1775579569873,
+    "src_ip": "10.0.0.42",
+    "count": 10
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-04-07T16:40:25.979267+00:00",
+    "unix_ms": 1775580025979,
+    "score": 0.5,
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift": false
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-04-07T16:40:36.002371+00:00",
+    "unix_ms": 1775580036002,
+    "score": 0.5014,
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift": false
+  },
+  {
+    "event": "action_taken",
+    "timestamp": "2026-04-07T16:40:36.646082+00:00",
+    "unix_ms": 1775580036646,
+    "ip": "10.4.18.229",
+    "reason": "anomaly_score=0.50",
+    "expires_at": "2026-04-07T17:40:36.645728+00:00",
+    "backend": "pfctl"
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-04-07T16:40:46.025427+00:00",
+    "unix_ms": 1775580046025,
+    "score": 0.5006,
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift": false
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-04-07T16:41:26.099972+00:00",
+    "unix_ms": 1775580086099,
+    "score": 0.52,
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift": false
+  },
+  {
+    "event": "detection",
+    "timestamp": "2026-04-07T16:41:56.163141+00:00",
+    "unix_ms": 1775580116163,
+    "score": 0.5054,
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift": false
+  }
+]

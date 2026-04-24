@@ -1,0 +1,35 @@
+{
+  "sentry": {
+    "status": "not_running"
+  },
+  "analyst": {
+    "status": "monitored",
+    "samples": 121,
+    "cpu_min": 0.0,
+    "cpu_max": 1.6,
+    "cpu_avg": 0.13,
+    "ram_min_mb": 5.72,
+    "ram_max_mb": 16.67,
+    "ram_avg_mb": 11.1
+  },
+  "shield": {
+    "status": "not_running"
+  },
+  "dashboard": {
+    "status": "monitored",
+    "samples": 121,
+    "cpu_min": 0.5,
+    "cpu_max": 18.2,
+    "cpu_avg": 3.3,
+    "ram_min_mb": 29.81,
+    "ram_max_mb": 148.27,
+    "ram_avg_mb": 115.96
+  },
+  "meta": {
+    "duration_s": 120,
+    "interval_s": 1.0,
+    "total_samples": 484,
+    "generated_at": "2026-02-24T16:26:36.473735+00:00",
+    "note": "Native macOS execution \u2014 no Docker container overhead"
+  }
+}

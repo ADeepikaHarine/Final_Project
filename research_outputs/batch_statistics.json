@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "runs_total": 10,
+    "runs_detected": 10,
+    "runs_missed": 0,
+    "seed": 42,
+    "generated_at": "2026-02-28T10:28:39.400307+00:00"
+  },
+  "total_latency": {
+    "n": 10,
+    "mean_ms": 14031.17,
+    "std_ms": 4533.26,
+    "se_ms": 1433.54,
+    "t_critical": 2.262,
+    "ci_95_lo_ms": 10788.5,
+    "ci_95_hi_ms": 17273.85,
+    "min_ms": 7321.62,
+    "max_ms": 20039.4,
+    "median_ms": 14194.3
+  },
+  "detection_latency": {
+    "n": 10,
+    "mean_ms": 5656.45,
+    "std_ms": 2529.51,
+    "se_ms": 799.9,
+    "t_critical": 2.262,
+    "ci_95_lo_ms": 3847.07,
+    "ci_95_hi_ms": 7465.83,
+    "min_ms": 1578.67,
+    "max_ms": 9042.2,
+    "median_ms": 6013.42
+  },
+  "action_latency": {
+    "n": 10,
+    "mean_ms": 8374.72,
+    "std_ms": 4176.69,
+    "se_ms": 1320.78,
+    "t_critical": 2.262,
+    "ci_95_lo_ms": 5387.11,
+    "ci_95_hi_ms": 11362.33,
+    "min_ms": 2367.28,
+    "max_ms": 14561.76,
+    "median_ms": 7604.18
+  }
+}

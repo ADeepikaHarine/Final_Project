@@ -1,0 +1,57 @@
+{
+  "suite": "baseline_comparison",
+  "n_samples": 2000,
+  "seed": 42,
+  "feature_dim": 7,
+  "timestamp": "2026-03-15T19:07:21Z",
+  "results": [
+    {
+      "accuracy": 0.8017,
+      "precision": 0.5102,
+      "recall": 0.2083,
+      "f1": 0.2959,
+      "memory_delta_mb": 0.1,
+      "latency_ms_per_sample": 0.0599,
+      "model": "Adaptive OC-SVM (Ours)"
+    },
+    {
+      "accuracy": 0.97,
+      "precision": 0.918,
+      "recall": 0.9333,
+      "f1": 0.9256,
+      "memory_delta_mb": 0.55,
+      "latency_ms_per_sample": 0.5727,
+      "model": "Isolation Forest"
+    },
+    {
+      "model": "Autoencoder",
+      "accuracy": null,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "memory_delta_mb": null,
+      "latency_ms_per_sample": null,
+      "note": "PyTorch not available"
+    },
+    {
+      "model": "CNN (1-D)",
+      "accuracy": null,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "memory_delta_mb": null,
+      "latency_ms_per_sample": null,
+      "note": "PyTorch not available"
+    },
+    {
+      "model": "LSTM",
+      "accuracy": null,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "memory_delta_mb": null,
+      "latency_ms_per_sample": null,
+      "note": "PyTorch not available"
+    }
+  ]
+}

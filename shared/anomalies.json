@@ -1,0 +1,1977 @@
+[
+  {
+    "id": 1775578541560,
+    "timestamp": "2026-04-07T16:15:41.560851+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 3,
+      "unique_ips": 2,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 3,
+      "port_entropy": 1.584962500721156,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775578551567,
+    "timestamp": "2026-04-07T16:15:51.573368+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 7,
+      "unique_ips": 5,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 7,
+      "port_entropy": 2.807354922057604,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775578561581,
+    "timestamp": "2026-04-07T16:16:01.583201+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 15,
+      "unique_ips": 8,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 15,
+      "port_entropy": 3.906890595608518,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775578571590,
+    "timestamp": "2026-04-07T16:16:11.594930+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 18,
+      "unique_ips": 8,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 18,
+      "port_entropy": 4.169925001442312,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775578581605,
+    "timestamp": "2026-04-07T16:16:21.610054+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 30,
+      "unique_ips": 11,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 30,
+      "port_entropy": 4.906890595608519,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775578591617,
+    "timestamp": "2026-04-07T16:16:31.617885+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 39,
+      "unique_ips": 11,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 39,
+      "port_entropy": 5.285402218862247,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775578601624,
+    "timestamp": "2026-04-07T16:16:41.627972+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 49,
+      "unique_ips": 11,
+      "arp_count": 0,
+      "scan_count": 3,
+      "outbound_count": 46,
+      "port_entropy": 5.213659140964122,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775578611637,
+    "timestamp": "2026-04-07T16:16:51.643200+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 97,
+      "unique_ips": 14,
+      "arp_count": 1,
+      "scan_count": 36,
+      "outbound_count": 60,
+      "port_entropy": 6.083861288889554,
+      "severity_ratio": 0.010309278350515464
+    },
+    "flagged_ips": [
+      "10.4.18.229",
+      "192.168.1.1",
+      "192.168.1.100"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775578621654,
+    "timestamp": "2026-04-07T16:17:01.656184+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 59,
+      "unique_ips": 14,
+      "arp_count": 0,
+      "scan_count": 8,
+      "outbound_count": 51,
+      "port_entropy": 4.70489951883208,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775578631664,
+    "timestamp": "2026-04-07T16:17:11.669706+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 60,
+      "unique_ips": 14,
+      "arp_count": 0,
+      "scan_count": 8,
+      "outbound_count": 52,
+      "port_entropy": 4.748776123920921,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775578641678,
+    "timestamp": "2026-04-07T16:17:21.680630+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 86,
+      "unique_ips": 13,
+      "arp_count": 0,
+      "scan_count": 9,
+      "outbound_count": 77,
+      "port_entropy": 5.487769141266888,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775578651685,
+    "timestamp": "2026-04-07T16:17:31.689630+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 78,
+      "unique_ips": 13,
+      "arp_count": 0,
+      "scan_count": 9,
+      "outbound_count": 69,
+      "port_entropy": 5.250650645074711,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579535245,
+    "timestamp": "2026-04-07T16:32:15.246277+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 6,
+      "unique_ips": 5,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 6,
+      "port_entropy": 2.584962500721156,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579545253,
+    "timestamp": "2026-04-07T16:32:25.254873+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 16,
+      "unique_ips": 7,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 16,
+      "port_entropy": 4.0,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579555264,
+    "timestamp": "2026-04-07T16:32:35.274136+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 56,
+      "unique_ips": 16,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 56,
+      "port_entropy": 5.807354922057609,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579565290,
+    "timestamp": "2026-04-07T16:32:45.293857+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 60,
+      "unique_ips": 17,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 60,
+      "port_entropy": 5.906890595608517,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579575301,
+    "timestamp": "2026-04-07T16:32:55.303818+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 62,
+      "unique_ips": 18,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 62,
+      "port_entropy": 5.954196310386873,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579585308,
+    "timestamp": "2026-04-07T16:33:05.309314+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 93,
+      "unique_ips": 19,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 93,
+      "port_entropy": 6.539158811108037,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579595316,
+    "timestamp": "2026-04-07T16:33:15.322517+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 98,
+      "unique_ips": 21,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 98,
+      "port_entropy": 6.614709844115218,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579605331,
+    "timestamp": "2026-04-07T16:33:25.336588+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 96,
+      "unique_ips": 21,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 96,
+      "port_entropy": 6.5849625007211605,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579615345,
+    "timestamp": "2026-04-07T16:33:35.347716+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 61,
+      "unique_ips": 13,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 61,
+      "port_entropy": 5.930737337562883,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579625352,
+    "timestamp": "2026-04-07T16:33:45.359947+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 67,
+      "unique_ips": 11,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 67,
+      "port_entropy": 6.066089190457767,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579635368,
+    "timestamp": "2026-04-07T16:33:55.372304+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 66,
+      "unique_ips": 11,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 66,
+      "port_entropy": 6.044394119358462,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579645382,
+    "timestamp": "2026-04-07T16:34:05.389698+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 45,
+      "unique_ips": 12,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 45,
+      "port_entropy": 5.491853096329673,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579655399,
+    "timestamp": "2026-04-07T16:34:15.402789+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 37,
+      "unique_ips": 9,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 37,
+      "port_entropy": 5.209453365628954,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579665410,
+    "timestamp": "2026-04-07T16:34:25.417439+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 34,
+      "unique_ips": 10,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 34,
+      "port_entropy": 5.087462841250338,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579675427,
+    "timestamp": "2026-04-07T16:34:35.431141+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 42,
+      "unique_ips": 15,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 42,
+      "port_entropy": 5.3923174227787625,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579685438,
+    "timestamp": "2026-04-07T16:34:45.441843+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 33,
+      "unique_ips": 14,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 33,
+      "port_entropy": 5.044394119358456,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579695452,
+    "timestamp": "2026-04-07T16:34:55.457705+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 57,
+      "unique_ips": 14,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 57,
+      "port_entropy": 5.832890014164737,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579705467,
+    "timestamp": "2026-04-07T16:35:05.470943+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 48,
+      "unique_ips": 13,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 48,
+      "port_entropy": 5.5849625007211605,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579715480,
+    "timestamp": "2026-04-07T16:35:15.484016+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 47,
+      "unique_ips": 14,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 47,
+      "port_entropy": 5.55458885167764,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579725491,
+    "timestamp": "2026-04-07T16:35:25.494499+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 43,
+      "unique_ips": 11,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 43,
+      "port_entropy": 5.426264754702098,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579735501,
+    "timestamp": "2026-04-07T16:35:35.505397+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 36,
+      "unique_ips": 6,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 36,
+      "port_entropy": 5.1699250014423095,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579745514,
+    "timestamp": "2026-04-07T16:35:45.520426+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 38,
+      "unique_ips": 6,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 38,
+      "port_entropy": 5.247927513443589,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579755530,
+    "timestamp": "2026-04-07T16:35:55.534230+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 18,
+      "unique_ips": 6,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 18,
+      "port_entropy": 4.169925001442312,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579765543,
+    "timestamp": "2026-04-07T16:36:05.549581+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 18,
+      "unique_ips": 5,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 18,
+      "port_entropy": 4.169925001442312,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579775557,
+    "timestamp": "2026-04-07T16:36:15.561275+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 21,
+      "unique_ips": 6,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 21,
+      "port_entropy": 4.39231742277876,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579785570,
+    "timestamp": "2026-04-07T16:36:25.573943+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 38,
+      "unique_ips": 9,
+      "arp_count": 0,
+      "scan_count": 6,
+      "outbound_count": 32,
+      "port_entropy": 3.981987609869001,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579795583,
+    "timestamp": "2026-04-07T16:36:35.584663+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 37,
+      "unique_ips": 9,
+      "arp_count": 0,
+      "scan_count": 7,
+      "outbound_count": 30,
+      "port_entropy": 3.625578799841713,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579805590,
+    "timestamp": "2026-04-07T16:36:45.594725+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 37,
+      "unique_ips": 9,
+      "arp_count": 0,
+      "scan_count": 8,
+      "outbound_count": 29,
+      "port_entropy": 3.3314298980274426,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579815606,
+    "timestamp": "2026-04-07T16:36:55.610705+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 35,
+      "unique_ips": 9,
+      "arp_count": 0,
+      "scan_count": 9,
+      "outbound_count": 26,
+      "port_entropy": 2.8232652239327334,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579825620,
+    "timestamp": "2026-04-07T16:37:05.624253+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 65,
+      "unique_ips": 12,
+      "arp_count": 0,
+      "scan_count": 9,
+      "outbound_count": 56,
+      "port_entropy": 4.780665924483409,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579835630,
+    "timestamp": "2026-04-07T16:37:15.635402+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 64,
+      "unique_ips": 11,
+      "arp_count": 0,
+      "scan_count": 9,
+      "outbound_count": 55,
+      "port_entropy": 4.738896519446436,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579845648,
+    "timestamp": "2026-04-07T16:37:25.654676+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 49,
+      "unique_ips": 10,
+      "arp_count": 0,
+      "scan_count": 4,
+      "outbound_count": 45,
+      "port_entropy": 5.124913925747862,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579855663,
+    "timestamp": "2026-04-07T16:37:35.667995+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 67,
+      "unique_ips": 13,
+      "arp_count": 0,
+      "scan_count": 7,
+      "outbound_count": 60,
+      "port_entropy": 5.110865309860753,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579865679,
+    "timestamp": "2026-04-07T16:37:45.683607+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 87,
+      "unique_ips": 14,
+      "arp_count": 0,
+      "scan_count": 16,
+      "outbound_count": 71,
+      "port_entropy": 4.454739626854344,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579875694,
+    "timestamp": "2026-04-07T16:37:55.699170+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 89,
+      "unique_ips": 14,
+      "arp_count": 0,
+      "scan_count": 17,
+      "outbound_count": 72,
+      "port_entropy": 4.384527812405468,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579885710,
+    "timestamp": "2026-04-07T16:38:05.714752+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 65,
+      "unique_ips": 10,
+      "arp_count": 0,
+      "scan_count": 17,
+      "outbound_count": 48,
+      "port_entropy": 3.15902473530656,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579895726,
+    "timestamp": "2026-04-07T16:38:15.731435+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 68,
+      "unique_ips": 9,
+      "arp_count": 0,
+      "scan_count": 19,
+      "outbound_count": 49,
+      "port_entropy": 2.9569169030813014,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579905738,
+    "timestamp": "2026-04-07T16:38:25.743822+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 75,
+      "unique_ips": 11,
+      "arp_count": 0,
+      "scan_count": 18,
+      "outbound_count": 57,
+      "port_entropy": 3.5698687503511346,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579915754,
+    "timestamp": "2026-04-07T16:38:35.762276+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 59,
+      "unique_ips": 11,
+      "arp_count": 0,
+      "scan_count": 14,
+      "outbound_count": 45,
+      "port_entropy": 3.6011864761819594,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579925769,
+    "timestamp": "2026-04-07T16:38:45.775204+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 46,
+      "unique_ips": 10,
+      "arp_count": 0,
+      "scan_count": 6,
+      "outbound_count": 40,
+      "port_entropy": 4.58835434717323,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579935787,
+    "timestamp": "2026-04-07T16:38:55.792248+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 45,
+      "unique_ips": 11,
+      "arp_count": 0,
+      "scan_count": 4,
+      "outbound_count": 41,
+      "port_entropy": 4.958519762996342,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579945804,
+    "timestamp": "2026-04-07T16:39:05.811980+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 45,
+      "unique_ips": 13,
+      "arp_count": 0,
+      "scan_count": 4,
+      "outbound_count": 41,
+      "port_entropy": 4.958519762996342,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579955823,
+    "timestamp": "2026-04-07T16:39:15.827951+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 43,
+      "unique_ips": 15,
+      "arp_count": 0,
+      "scan_count": 2,
+      "outbound_count": 41,
+      "port_entropy": 5.240218243074191,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579965836,
+    "timestamp": "2026-04-07T16:39:25.845749+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 36,
+      "unique_ips": 14,
+      "arp_count": 0,
+      "scan_count": 2,
+      "outbound_count": 34,
+      "port_entropy": 4.947702779220088,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579975857,
+    "timestamp": "2026-04-07T16:39:35.863803+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 89,
+      "unique_ips": 15,
+      "arp_count": 0,
+      "scan_count": 16,
+      "outbound_count": 73,
+      "port_entropy": 4.660226850944009,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579985874,
+    "timestamp": "2026-04-07T16:39:45.877140+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 113,
+      "unique_ips": 15,
+      "arp_count": 0,
+      "scan_count": 21,
+      "outbound_count": 92,
+      "port_entropy": 4.615458702814879,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775579995890,
+    "timestamp": "2026-04-07T16:39:55.899320+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 137,
+      "unique_ips": 19,
+      "arp_count": 0,
+      "scan_count": 24,
+      "outbound_count": 113,
+      "port_entropy": 4.9718007512777,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580005909,
+    "timestamp": "2026-04-07T16:40:05.917967+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 153,
+      "unique_ips": 20,
+      "arp_count": 0,
+      "scan_count": 30,
+      "outbound_count": 123,
+      "port_entropy": 5.05216294872937,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580015925,
+    "timestamp": "2026-04-07T16:40:15.939919+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.0,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 183,
+      "unique_ips": 24,
+      "arp_count": 0,
+      "scan_count": 31,
+      "outbound_count": 152,
+      "port_entropy": 5.614623054815874,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 0,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580025951,
+    "timestamp": "2026-04-07T16:40:25.975955+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.5,
+    "is_anomaly": true,
+    "features": {
+      "alert_count": 189,
+      "unique_ips": 26,
+      "arp_count": 0,
+      "scan_count": 32,
+      "outbound_count": 157,
+      "port_entropy": 5.663932579026359,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580035987,
+    "timestamp": "2026-04-07T16:40:35.996652+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.5014,
+    "is_anomaly": true,
+    "features": {
+      "alert_count": 132,
+      "unique_ips": 23,
+      "arp_count": 0,
+      "scan_count": 18,
+      "outbound_count": 114,
+      "port_entropy": 5.8643238710145855,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580046012,
+    "timestamp": "2026-04-07T16:40:46.017858+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.5006,
+    "is_anomaly": true,
+    "features": {
+      "alert_count": 103,
+      "unique_ips": 21,
+      "arp_count": 0,
+      "scan_count": 12,
+      "outbound_count": 91,
+      "port_entropy": 5.752321908156481,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580056033,
+    "timestamp": "2026-04-07T16:40:56.039388+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4676,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 76,
+      "unique_ips": 15,
+      "arp_count": 0,
+      "scan_count": 9,
+      "outbound_count": 67,
+      "port_entropy": 5.185945635082693,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580066051,
+    "timestamp": "2026-04-07T16:41:06.058295+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4438,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 57,
+      "unique_ips": 14,
+      "arp_count": 0,
+      "scan_count": 4,
+      "outbound_count": 53,
+      "port_entropy": 5.41183738258579,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580076070,
+    "timestamp": "2026-04-07T16:41:16.076612+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4455,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 27,
+      "unique_ips": 9,
+      "arp_count": 0,
+      "scan_count": 4,
+      "outbound_count": 23,
+      "port_entropy": 3.6982458350160328,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580086086,
+    "timestamp": "2026-04-07T16:41:26.093371+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.52,
+    "is_anomaly": true,
+    "features": {
+      "alert_count": 29,
+      "unique_ips": 6,
+      "arp_count": 0,
+      "scan_count": 9,
+      "outbound_count": 20,
+      "port_entropy": 2.0748560725266025,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580096104,
+    "timestamp": "2026-04-07T16:41:36.111109+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4846,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 47,
+      "unique_ips": 8,
+      "arp_count": 0,
+      "scan_count": 9,
+      "outbound_count": 38,
+      "port_entropy": 3.8373415590089524,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580106125,
+    "timestamp": "2026-04-07T16:41:46.138644+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.493,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 51,
+      "unique_ips": 7,
+      "arp_count": 0,
+      "scan_count": 9,
+      "outbound_count": 42,
+      "port_entropy": 4.089864111472907,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580116149,
+    "timestamp": "2026-04-07T16:41:56.158306+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.5054,
+    "is_anomaly": true,
+    "features": {
+      "alert_count": 54,
+      "unique_ips": 7,
+      "arp_count": 0,
+      "scan_count": 10,
+      "outbound_count": 44,
+      "port_entropy": 4.046764059971731,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580126172,
+    "timestamp": "2026-04-07T16:42:06.177438+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4753,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 57,
+      "unique_ips": 10,
+      "arp_count": 0,
+      "scan_count": 9,
+      "outbound_count": 48,
+      "port_entropy": 4.41691417635021,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580136189,
+    "timestamp": "2026-04-07T16:42:16.196641+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4581,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 60,
+      "unique_ips": 12,
+      "arp_count": 0,
+      "scan_count": 8,
+      "outbound_count": 52,
+      "port_entropy": 4.8402239289418505,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580146209,
+    "timestamp": "2026-04-07T16:42:26.215788+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4498,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 54,
+      "unique_ips": 13,
+      "arp_count": 0,
+      "scan_count": 3,
+      "outbound_count": 51,
+      "port_entropy": 5.4676694465277835,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580156231,
+    "timestamp": "2026-04-07T16:42:36.239295+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4573,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 51,
+      "unique_ips": 16,
+      "arp_count": 0,
+      "scan_count": 2,
+      "outbound_count": 49,
+      "port_entropy": 5.515562596873461,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580166249,
+    "timestamp": "2026-04-07T16:42:46.256162+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4556,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 49,
+      "unique_ips": 16,
+      "arp_count": 0,
+      "scan_count": 2,
+      "outbound_count": 47,
+      "port_entropy": 5.45144453799276,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580176268,
+    "timestamp": "2026-04-07T16:42:56.274486+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4652,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 48,
+      "unique_ips": 16,
+      "arp_count": 0,
+      "scan_count": 1,
+      "outbound_count": 47,
+      "port_entropy": 5.543295834054494,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580186289,
+    "timestamp": "2026-04-07T16:43:06.295188+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.459,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 42,
+      "unique_ips": 13,
+      "arp_count": 0,
+      "scan_count": 1,
+      "outbound_count": 41,
+      "port_entropy": 5.344698375159715,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580196307,
+    "timestamp": "2026-04-07T16:43:16.311012+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4602,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 35,
+      "unique_ips": 12,
+      "arp_count": 0,
+      "scan_count": 1,
+      "outbound_count": 34,
+      "port_entropy": 5.072140159802107,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580206318,
+    "timestamp": "2026-04-07T16:43:26.337659+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4749,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 45,
+      "unique_ips": 13,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 45,
+      "port_entropy": 5.491853096329673,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580216347,
+    "timestamp": "2026-04-07T16:43:36.353731+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4834,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 58,
+      "unique_ips": 13,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 58,
+      "port_entropy": 5.85798099512757,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580226366,
+    "timestamp": "2026-04-07T16:43:46.372602+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4831,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 56,
+      "unique_ips": 13,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 56,
+      "port_entropy": 5.807354922057609,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580236379,
+    "timestamp": "2026-04-07T16:43:56.386828+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4836,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 59,
+      "unique_ips": 13,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 59,
+      "port_entropy": 5.882643049361836,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580246397,
+    "timestamp": "2026-04-07T16:44:06.398764+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4825,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 61,
+      "unique_ips": 14,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 61,
+      "port_entropy": 5.930737337562883,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580256406,
+    "timestamp": "2026-04-07T16:44:16.418193+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4842,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 72,
+      "unique_ips": 14,
+      "arp_count": 0,
+      "scan_count": 0,
+      "outbound_count": 72,
+      "port_entropy": 6.1699250014423175,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580266430,
+    "timestamp": "2026-04-07T16:44:26.439310+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4458,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 78,
+      "unique_ips": 16,
+      "arp_count": 0,
+      "scan_count": 5,
+      "outbound_count": 73,
+      "port_entropy": 5.797533657259557,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580276457,
+    "timestamp": "2026-04-07T16:44:36.466342+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4484,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 60,
+      "unique_ips": 13,
+      "arp_count": 0,
+      "scan_count": 7,
+      "outbound_count": 53,
+      "port_entropy": 4.930167946706388,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580286477,
+    "timestamp": "2026-04-07T16:44:46.494986+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4613,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 80,
+      "unique_ips": 17,
+      "arp_count": 0,
+      "scan_count": 8,
+      "outbound_count": 72,
+      "port_entropy": 5.4533422411216605,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  },
+  {
+    "id": 1775580296512,
+    "timestamp": "2026-04-07T16:44:56.519089+00:00",
+    "window_seconds": 60,
+    "anomaly_score": 0.4947,
+    "is_anomaly": false,
+    "features": {
+      "alert_count": 140,
+      "unique_ips": 22,
+      "arp_count": 0,
+      "scan_count": 9,
+      "outbound_count": 131,
+      "port_entropy": 6.552778568691919,
+      "severity_ratio": 0.0
+    },
+    "flagged_ips": [
+      "10.4.18.229"
+    ],
+    "method": "adaptive_ocsvm",
+    "drift_detected": false,
+    "model_retrains": 1,
+    "model_drift_count": 0
+  }
+]

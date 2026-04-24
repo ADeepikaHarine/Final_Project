@@ -1,0 +1,23 @@
+{
+  "ts": "2026-03-16T17:26:04.286834+00:00",
+  "net_score": 0.8011,
+  "net_threshold": 0.7,
+  "syscall_events": [
+    {
+      "syscall": "execve",
+      "comm": "bash",
+      "pid": 999,
+      "path": "/bin/sh",
+      "ts_iso": "2026-03-16T17:26:04.261205+00:00"
+    }
+  ],
+  "corr_window_ms": 500,
+  "action": "IMMEDIATE_CRITICAL_BLOCK",
+  "blocked_ips": [
+    "10.0.0.99"
+  ],
+  "tier": "DEEP",
+  "feature_set": "deep",
+  "latency_ms": 0.008,
+  "true_positive": null
+}

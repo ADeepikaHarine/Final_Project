@@ -1,0 +1,18 @@
+{
+  "service": "analyst",
+  "status": "running",
+  "timestamp": "2026-04-07T16:44:56.522843+00:00",
+  "last_score": 0.4947,
+  "is_anomaly": false,
+  "method": "adaptive_ocsvm",
+  "drift_detected": false,
+  "model": {
+    "buffer_size": 77,
+    "is_fitted": true,
+    "drift_count": 0,
+    "retrain_count": 1,
+    "total_samples": 77,
+    "nu": 0.05,
+    "window_size": 200
+  }
+}

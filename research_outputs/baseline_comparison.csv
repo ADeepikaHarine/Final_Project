@@ -1,0 +1,6 @@
+model,accuracy,precision,recall,f1,memory_delta_mb,latency_ms_per_sample,note
+Adaptive OC-SVM (Ours),0.8017,0.5102,0.2083,0.2959,0.1,0.0599,
+Isolation Forest,0.97,0.918,0.9333,0.9256,0.55,0.5727,
+Autoencoder,,,,,,,PyTorch not available
+CNN (1-D),,,,,,,PyTorch not available
+LSTM,,,,,,,PyTorch not available

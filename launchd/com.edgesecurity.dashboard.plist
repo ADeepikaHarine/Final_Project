@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+    "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.edgesecurity.dashboard</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>-m</string>
+        <string>streamlit</string>
+        <string>run</string>
+        <string>/Users/a.deepikaharine/Downloads/PROJECT NEW/edge-security/dashboard/app.py</string>
+        <string>--server.port</string>
+        <string>8080</string>
+        <string>--server.address</string>
+        <string>localhost</string>
+        <string>--server.headless</string>
+        <string>true</string>
+        <string>--browser.gatherUsageStats</string>
+        <string>false</string>
+    </array>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>KeepAlive</key>
+    <true/>
+
+    <key>StandardOutPath</key>
+    <string>/tmp/edgesecurity-dashboard.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/tmp/edgesecurity-dashboard-err.log</string>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/a.deepikaharine/Downloads/PROJECT NEW/edge-security</string>
+
+    <key>ThrottleInterval</key>
+    <integer>5</integer>
+</dict>
+</plist>
